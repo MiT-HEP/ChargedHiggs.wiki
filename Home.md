@@ -1,0 +1,9 @@
+Welcome to the ChargedHiggs wiki!
+
+## Introduction 
+The code is a framework to run over the NeroNtuples and produce plots or trees.
+It handles objects selections, corrections, and syst changes.
+The following analysis have been implemented so far:
+* ChargedHiggs to TauNu
+* DY cross checks
+* ...
