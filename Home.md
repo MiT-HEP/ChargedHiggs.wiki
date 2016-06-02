@@ -19,6 +19,18 @@ The following analysis have been implemented so far:
    * [Pileup](https://github.com/MiT-HEP/ChargedHiggs/wiki/Pileup-Reweighting)
 * [Analysis](https://github.com/MiT-HEP/ChargedHiggs/wiki/Analysis)
    * [JSON and Filters](https://github.com/MiT-HEP/ChargedHiggs/wiki/JSON-and-Filters)
+* Correctors
+
+## Development:
+* Looper
+   * Loader
+   * Event 
+       * Weight
+       * Jets
+       * Leptons
+       * Taus
+       * Photons
+   * Smearings
 
 ## Tips:
 * [Indentation](https://github.com/MiT-HEP/ChargedHiggs/wiki/Indentation)
