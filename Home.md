@@ -16,4 +16,4 @@ The following analysis have been implemented so far:
 * [Config Files](https://github.com/MiT-HEP/ChargedHiggs/wiki/ConfigFiles)
    * [Scale Factor Database](https://github.com/MiT-HEP/ChargedHiggs/wiki/Scale-Factor-Database)
    * [Monte Carlo Database](https://github.com/MiT-HEP/ChargedHiggs/wiki/Monte-Carlo-Database)
-   * Pileup
+   * [Pileup](https://github.com/MiT-HEP/ChargedHiggs/wiki/Pileup-Reweighting)
