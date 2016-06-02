@@ -13,7 +13,7 @@ The content depends on the key itself.
 * 'Analysis = AnalysisBase,Analysis2 ': run the following analysis (that inherths from AnalysisBase) in that specifici order
 * 'config = AnalysisBase|a=1,b=2,c(3)': configure the analysis setting the public members, or running the public member functions ...
 * 'Branches': file that contains the list of branches that will be set as active.
-* 'pileup': pileup reweighting file. 'pileupRun' and 'pileupLumi' can be used for run dependent MC.
+* 'pileup': pileup reweighting file. 'pileupRun' and 'pileupLumi' can be used for run dependent MC. For a complete description go [here](https://github.com/MiT-HEP/ChargedHiggs/wiki/Pileup-Reweighting).
 * 'Lumi': Scale all the MC by this factor.
 * 'Correct': Correctors, that needs to be loaded. Correctors are configured as the analysis.
 
