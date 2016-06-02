@@ -6,6 +6,8 @@ This are constructed in the looper and can be used in the analysis.
 Scale Factors Database are parsed by: 
 >python/ParseDat.py ReadSFDB
 
+**WARNING**: Scale factors are not applied on data, unless a specific guard is removed by asking e->weight(false).
+
 Different type of scale factors are supported:
 * 'include' read file  
 * Base scale factors
