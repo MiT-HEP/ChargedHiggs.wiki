@@ -10,5 +10,6 @@ The following analysis have been implemented so far:
 
 
 ## Table Of Contents:
-[Installation](https://github.com/MiT-HEP/ChargedHiggs/wiki/Installation)
-[Batch submission](https://github.com/MiT-HEP/ChargedHiggs/wiki/Batch-Submission)
+* [Installation](https://github.com/MiT-HEP/ChargedHiggs/wiki/Installation)
+* [Batch submission](https://github.com/MiT-HEP/ChargedHiggs/wiki/Batch-Submission)
+* [Local Run](https://github.com/MiT-HEP/ChargedHiggs/wiki/Local-Run)
