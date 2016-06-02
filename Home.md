@@ -7,3 +7,7 @@ The following analysis have been implemented so far:
 * ChargedHiggs to TauNu
 * DY cross checks
 * ...
+
+
+## Table Of Contents:
+(Installation)[https://github.com/MiT-HEP/ChargedHiggs/wiki/Installation]
