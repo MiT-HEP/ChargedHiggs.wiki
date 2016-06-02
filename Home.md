@@ -13,3 +13,4 @@ The following analysis have been implemented so far:
 * [Installation](https://github.com/MiT-HEP/ChargedHiggs/wiki/Installation)
 * [Batch submission](https://github.com/MiT-HEP/ChargedHiggs/wiki/Batch-Submission)
 * [Local Run](https://github.com/MiT-HEP/ChargedHiggs/wiki/Local-Run)
+* [Config Files](https://github.com/MiT-HEP/ChargedHiggs/wiki/ConfigFiles)
