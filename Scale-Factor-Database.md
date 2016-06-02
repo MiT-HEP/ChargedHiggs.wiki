@@ -3,6 +3,9 @@ The Scale factor database,
 contains a list of scale-factors associated to a label. 
 This are constructed in the looper and can be used in the analysis.
 
+Scale Factors Database are parsed by: 
+>python/ParseDat.py ReadSFDB
+
 Different type of scale factors are supported:
 * 'include' read file  
 * Base scale factors
