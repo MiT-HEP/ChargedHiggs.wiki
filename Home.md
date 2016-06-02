@@ -18,8 +18,7 @@ The following analysis have been implemented so far:
    * [Monte Carlo Database](https://github.com/MiT-HEP/ChargedHiggs/wiki/Monte-Carlo-Database)
    * [Pileup](https://github.com/MiT-HEP/ChargedHiggs/wiki/Pileup-Reweighting)
 * [Analysis](https://github.com/MiT-HEP/ChargedHiggs/wiki/Analysis)
-   * [JSON Analysis](https://github.com/MiT-HEP/ChargedHiggs/wiki/JSON)
-   * Met Filters
+   * [JSON and Filters](https://github.com/MiT-HEP/ChargedHiggs/wiki/JSON-and-Filters)
 
 ## Tips:
 * [Indentation](https://github.com/MiT-HEP/ChargedHiggs/wiki/Indentation)
