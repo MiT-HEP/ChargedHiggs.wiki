@@ -1,5 +1,8 @@
-If you want to reindent in **vim**: `G=gg` or in insert mode `CTRL-F`
+If you want to reindent in **vim**: 
+* Redindent all `gg=G` 
+* Line: `==`, or in insert mode `CTRL-F`
 
+```
 // Local Variables:
 // mode:c++
 // indent-tabs-mode:nil
@@ -7,3 +10,4 @@ If you want to reindent in **vim**: `G=gg` or in insert mode `CTRL-F`
 // c-basic-offset:4
 // End:
 // vim: tabstop=4 expandtab shiftwidth=4 softtabstop=4 
+```
