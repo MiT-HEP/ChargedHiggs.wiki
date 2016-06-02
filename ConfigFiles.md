@@ -7,7 +7,7 @@ The content depends on the key itself.
 * 'Files': the files to be run are file1,file2,/store..
 * 'addfiles': add these files to the Files to be run on.
 * 'Output': output file name will be...
-* 'MCDB': the Monte Carlo database file is ...
+* 'MCDB': the Monte Carlo database file. For a complete description go [here](https://github.com/MiT-HEP/ChargedHiggs/wiki/Monte-Carlo-Database)
 * 'SFDB': the scale factor database file. For a complete description go [here](https://github.com/MiT-HEP/ChargedHiggs/wiki/Scale-Factor-Database)
 * 'Smears = @SmearBase,JER,JES': Book the systematics smears, by name, or by constructor (@)
 * 'Analysis = AnalysisBase,Analysis2 ': run the following analysis (that inherths from AnalysisBase) in that specifici order
