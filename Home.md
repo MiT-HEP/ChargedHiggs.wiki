@@ -20,6 +20,8 @@ The following analysis have been implemented so far:
 * [Analysis](https://github.com/MiT-HEP/ChargedHiggs/wiki/Analysis)
    * [JSON and Filters](https://github.com/MiT-HEP/ChargedHiggs/wiki/JSON-and-Filters)
 * Correctors
+* Run Fit
+* Run Combine
 
 ## Development:
 * Looper
@@ -31,6 +33,8 @@ The following analysis have been implemented so far:
        * Taus
        * Photons
    * Smearings
+* Fitter
+* Combine
 
 ## Tips:
 * [Indentation](https://github.com/MiT-HEP/ChargedHiggs/wiki/Indentation)
