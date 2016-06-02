@@ -10,4 +10,4 @@ The following analysis have been implemented so far:
 
 
 ## Table Of Contents:
-(Installation)[https://github.com/MiT-HEP/ChargedHiggs/wiki/Installation]
+[Installation](https://github.com/MiT-HEP/ChargedHiggs/wiki/Installation)
