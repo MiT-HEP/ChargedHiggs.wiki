@@ -22,19 +22,7 @@ The following analysis have been implemented so far:
 * Correctors
 * Run Fit
 * Run Combine
-
-## Development:
-* Looper
-   * Loader
-   * Event 
-       * Weight
-       * Jets
-       * Leptons
-       * Taus
-       * Photons
-   * Smearings
-* Fitter
-* Combine
+* [Development](https://github.com/MiT-HEP/ChargedHiggs/wiki/Development)
 
 ## Tips:
 * [Indentation](https://github.com/MiT-HEP/ChargedHiggs/wiki/Indentation)
