@@ -60,3 +60,14 @@ for the signal plots in categories I was using:
 mkdir Hmumu
 python script/makeFinalPlotsHmm.py -i test/Hmumu/Hmumu${POSTFIX}/Hmumu${POSTFIX}.root
 ~~~
+
+Modifying analysis
+------------------
+
+for a description of the analysis flow see [here](https://github.com/MiT-HEP/ChargedHiggs/wiki/Analysis)
+
+* Lepton selection is implemented [here](https://github.com/MiT-HEP/ChargedHiggs/blob/master/src/AnalysisHmumu.cpp#L4)
+* Categorization is [here](https://github.com/MiT-HEP/ChargedHiggs/blob/master/src/AnalysisHmumu.cpp#L23)
+   * when modified python/fitter needs to be modified accordingly.
+* Histogram binning is [here](https://github.com/MiT-HEP/ChargedHiggs/blob/master/src/AnalysisHmumu.cpp#L101). Keep it fine. it's easy to rebin later if needed.
+
