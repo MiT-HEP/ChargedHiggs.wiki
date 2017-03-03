@@ -44,11 +44,11 @@ combine -M Asymptotic -m 125.09 -t -1 --run=expected cms_datacard_hmumu.root
 ~~~
 
 > -- Asymptotic -- 
->Expected  2.5%: r < 0.9172
->Expected 16.0%: r < 1.2272
->Expected 50.0%: r < 1.6953
->Expected 84.0%: r < 2.3643
->Expected 97.5%: r < 3.1383
+> Expected  2.5%: r < 0.9172
+> Expected 16.0%: r < 1.2272
+> Expected 50.0%: r < 1.6953
+> Expected 84.0%: r < 2.3643
+> Expected 97.5%: r < 3.1383
 
 **N.B.:** In the future I will import all the combination stuff we need in `python/combine.py`
 
