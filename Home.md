@@ -19,6 +19,7 @@ The following analysis have been implemented so far:
    * [Pileup](https://github.com/MiT-HEP/ChargedHiggs/wiki/Pileup-Reweighting)
 * [Analysis](https://github.com/MiT-HEP/ChargedHiggs/wiki/Analysis)
    * [JSON and Filters](https://github.com/MiT-HEP/ChargedHiggs/wiki/JSON-and-Filters)
+   * [Hmm](https://github.com/MiT-HEP/ChargedHiggs/wiki/Hmm-Analysis)
 * Correctors
 * Run Fit
 * Run Combine
