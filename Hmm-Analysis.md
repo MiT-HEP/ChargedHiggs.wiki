@@ -78,6 +78,10 @@ for the signal plots in categories I was using:
 mkdir Hmumu
 python script/makeFinalPlotsHmm.py -i test/Hmumu/Hmumu${POSTFIX}/Hmumu${POSTFIX}.root
 ~~~
+for syst. plots:
+~~~bash
+python script/drawSyst.py --rebin=20 --base=HmumuAnalysis/Vars/Mmm_Untag0_BB_GluGlu_HToMuMu_M125 -i test/Hmumu/Hmumu${POSTFIX}/Hmumu${POSTFIX}.root --syst=PU
+~~~
 
 Modifying analysis
 ------------------
