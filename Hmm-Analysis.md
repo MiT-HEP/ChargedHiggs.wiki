@@ -36,7 +36,25 @@ Combination
 -----------
 Analysis is STILL BLIND: always use "-t -1" and "run=expected" in combine!!
 I put a possible datacard in test/cms_datacard_hmumu.txt
+### Produce category migration systematics:
+**N.B.**: You need to have run with the relevant systematic shift.
 
+~~~bash
+SYST="_JES_BTAG"; python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=PU --outname=cms_pu
+SYST="_JES_BTAG"; python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=JES --outname=cms_scale_j
+SYST="_JES_BTAG"; python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=BTAGB --outname=cms_eff_b
+SYST="_JES_BTAG"; python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=BTAGL --outname=cms_fake_b
+SYST="_PDFSCALES"; python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=Pdf --outname=cms_pdf
+SYST="_PDFSCALES"; python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=Scale --outname=cms_theory_scale
+SYST="_JESSOURCE"; 
+for s in AbsoluteStat AbsoluteScale AbsoluteMPFBias Fragmentation SinglePionECAL FlavorQCD TimePtEta RelativeJEREC1 RelativeJEREC2 RelativeJERHF RelativePtBB RelativePtEC1 RelativePtEC2 RelativePtHF RelativeBal RelativeFSR PileUpDataMC PileUpPtRef PileUpPtBB PileUpPtEC1 PileUpPtEC2 PileUpPtHF; 
+do
+   python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=$s --outname=cms_scale_j_$s ; 
+done
+
+~~~
+
+### Run combine
 Convert it in a combine workspace:
 ~~~bash
 text2workspace.py -o cms_datacard_hmumu.root test/cms_datacard_hmumu.txt
