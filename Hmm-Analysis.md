@@ -49,7 +49,7 @@ SYST="_PDFSCALES"; python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${S
 SYST="_JESSOURCE"; 
 for s in AbsoluteStat AbsoluteScale AbsoluteMPFBias Fragmentation SinglePionECAL FlavorQCD TimePtEta RelativeJEREC1 RelativeJEREC2 RelativeJERHF RelativePtBB RelativePtEC1 RelativePtEC2 RelativePtHF RelativeBal RelativeFSR PileUpDataMC PileUpPtRef PileUpPtBB PileUpPtEC1 PileUpPtEC2 PileUpPtHF; 
 do
-   python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=$s --outname=cms_scale_j_$s ; 
+   python script/dumpSystHmm.py -i test/Hmumu/Hmumu${POSTFIX}${SYST}/Hmumu${POSTFIX}${SYST}.root --syst=JES_$s --outname=cms_scale_j_$s ; 
 done
 
 ~~~
