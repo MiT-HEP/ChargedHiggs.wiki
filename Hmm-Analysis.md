@@ -70,6 +70,14 @@ combine -M Asymptotic -m 125.09 -t -1 --run=expected cms_datacard_hmumu.root
 
 **N.B.:** In the future I will import all the combination stuff we need in `python/combine.py`
 
+~~~bash
+python script/combine.py -M Asymptotic -i test/cms_datacard_hmumu.txt --onews --rmax=10 --begin=120,121,122,123,124,124.8,124.9,125,125.1,125.2,126,127,128,129,130 -q 1nh -d test/Hmumu/combine_$POSTFIX
+~~~
+hadd the files
+~~~bash
+python script/makeCombinePlots.py -f test/Hmumu/combine_$POSTFIX/combine_$POSTFIX.root -o Hmumu/limit -v --yaxis=0.1,10 --xaxis=120,130
+~~~
+
 Plots
 -----
 
