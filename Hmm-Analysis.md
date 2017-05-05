@@ -2,7 +2,12 @@ Setup
 -----
 
 Set up the area with combine as described [here](https://github.com/MiT-HEP/ChargedHiggs/wiki/Installation).   
-Use as CMSSW release CMSSW_7_6_5 (*combine doesn't compile in 80X*, though you may try to merge amarini:HiggsAnalysis-CombinedLimit/cmssw80x but not recommended so far).
+Use as CMSSW release 
+> CMSSW_9_1_0_pre2 
+combine doesn't compile in 80X*, you need to merge amarini:HiggsAnalysis-CombinedLimit/cmssw80x .
+
+Merge latest development from the fork
+> amarini/taunu_and_hmm
 
 Run
 ---
