@@ -39,8 +39,10 @@ python python/fitter.py -c BackgroundFitter -f test/Hmumu/Hmumu${POSTFIX}/Hmumu$
 
 Combination
 -----------
-Analysis is STILL BLIND: always use "-t -1" and "run=expected" in combine!!
-I put a possible datacard in test/cms_datacard_hmumu.txt
+Analysis is **STILL BLIND**: always use "-t -1" and "run=expected" in combine!!
+I put the possible datacard in 
+>test/cms_datacard_hmumu_cat13.txt
+
 ### Produce category migration systematics:
 **N.B.**: You need to have run with the relevant systematic shift.
 
@@ -76,11 +78,16 @@ combine -M Asymptotic -m 125.09 -t -1 --run=expected cms_datacard_hmumu.root
 **N.B.:** In the future I will import all the combination stuff we need in `python/combine.py`
 
 ~~~bash
-python script/combine.py -M Asymptotic -i test/cms_datacard_hmumu.txt --onews --rmax=10 --begin=120,121,122,123,124,124.8,124.9,125,125.1,125.2,126,127,128,129,130 -q 1nh -d test/Hmumu/combine_$POSTFIX
+python script/combine.py -M Asymptotic -i test/cms_datacard_hmumu.txt --onews --rmax=10 --begin=120,121,122,123,124,124.8,124.9,125,125.1,125.2,126,127,128,129,130 -q 8nh -d test/Hmumu/combine_$POSTFIX
 ~~~
 hadd the files
 ~~~bash
 python script/makeCombinePlots.py -f test/Hmumu/combine_$POSTFIX/combine_$POSTFIX.root -o Hmumu/limit -v --yaxis=0.1,10 --xaxis=120,130
+~~~
+
+Or the AsymptoticGrid:
+~~~bash
+python script/combine.py -M AsymptoticGrid -i test/cms_datacard_hmumu.txt --onews --begin=120,125130 -q 8nh -d test/Hmumu/combine_$POSTFIX --rmin=0 --rmax=6 --npoints=100 --njobs=10
 ~~~
 
 Plots
@@ -89,7 +96,7 @@ Plots
 for the signal plots in categories I was using:
 ~~~bash
 mkdir Hmumu
-python script/makeFinalPlotsHmm.py -i test/Hmumu/Hmumu${POSTFIX}/Hmumu${POSTFIX}.root
+python script/makeFinalPlotsHmm.py -i test/Hmumu/Hmumu${POSTFIX}/Hmumu${POSTFIX}.root -o Hmumu/${postfix}/plots --hmm=hmmAutoCat
 ~~~
 for syst. plots:
 ~~~bash
