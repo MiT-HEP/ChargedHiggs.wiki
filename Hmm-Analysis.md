@@ -96,11 +96,25 @@ Plots
 for the signal plots in categories I was using:
 ~~~bash
 mkdir Hmumu
-python script/makeFinalPlotsHmm.py -i test/Hmumu/Hmumu${POSTFIX}/Hmumu${POSTFIX}.root -o Hmumu/${postfix}/plots --hmm=hmmAutoCat
+python script/Hmumu/makeFinalPlotsHmm.py -i test/Hmumu/Hmumu${POSTFIX}/Hmumu${POSTFIX}.root -o Hmumu/${postfix}/plots --hmm=hmmWithTTH
 ~~~
+
+Specific plots. Bdt, BdtQuantile and Met
+~~~
+python script/Hmumu/makeFinalPlotsHmm.py --noSig --hmm=hmmWithTTH --xrange=-1,1 -o Hmumu/2017_07_20_NewCat4/Extra -c '' -v BdtOnH -i test/Hmumu/Hmumu_2017_07_20_NewCat4/Hmumu_2017_07_20_NewCat4.root  --doRemap --rebin=1 -x 0,1
+python script/Hmumu/makeFinalPlotsHmm.py --noSig --hmm=hmmWithTTH --xrange=-1,1 -o Hmumu/2017_07_20_NewCat4/Extra -c '' -v BdtOnH -i test/Hmumu/Hmumu_2017_07_20_NewCat4/Hmumu_2017_07_20_NewCat4.root  --rebin=10
+python script/Hmumu/makeFinalPlotsHmm.py --noSig --hmm=hmmAutoCat --xrange=0,300 -o Hmumu/2017_07_20_NewCat4/Extra -c '' -v MetOnH -i test/Hmumu/Hmumu_2017_07_20_NewCat4/Hmumu_2017_07_20_NewCat4.root   --rebin=10
+~~~
+
 for syst. plots:
 ~~~bash
 python script/drawSyst.py --rebin=20 --base=HmumuAnalysis/Vars/Mmm_Untag0_BB_GluGlu_HToMuMu_M125 -i test/Hmumu/Hmumu${POSTFIX}/Hmumu${POSTFIX}.root --syst=PU
+~~~
+
+Plot Background and Signal model plots.
+~~~
+DISPLAY=XXXX python script/Hmumu/makeBackgroundPlots.py -i Hmumu/2017_07_20_NewCat4/BackgroundModel.root -p Hmumu/2017_07_20_NewCat4/bkgfit/final/
+DISPLAY=XXX python script/Hmumu/plotSignalModel.py  -i Hmumu/2017_07_20_NewCat4/SignalModel.root -p Hmumu/2017_07_20_NewCat4/sigfit/final/
 ~~~
 
 Modifying analysis
